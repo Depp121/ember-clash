@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #160a20; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Arial, Helvetica, sans-serif; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #2a1238; }
+  #status { color: #ffd9a0; background: #241631; padding: 8px 14px;
+    font-size: 15px; text-align: center; }
+  #help { color: #b9a3cc; background: #1c1026; padding: 6px 14px 10px;
+    font-size: 13px; text-align: center; line-height: 1.5; }
+  b { color: #ffd23f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="status">Loading Ember Clash…</div>
+  <div id="help"><b>P1 Kira:</b> A/D move · W jump · S block · F punch · G kick
+    &nbsp;|&nbsp; <b>P2 Volt:</b> ←/→ move · ↑ jump · ↓ block · , punch · . kick
+    &nbsp;|&nbsp; Enter start · P pause · R restart</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
